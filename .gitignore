@@ -1,0 +1,4 @@
+# Environment variables local to your development machine
+# Do not commit this file to version control
+.env.local
+venv/
